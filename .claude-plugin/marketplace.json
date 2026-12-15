@@ -1,0 +1,15 @@
+{
+  "name": "scrambl",
+  "description": "Plugins von Scrambl. AG",
+  "owner": {
+    "name": "Scrambl. AG",
+    "email": "support@scrambl.org"
+  },
+  "plugins": [
+    {
+      "name": "scrambl-skills-intelligence",
+      "source": "./",
+      "description": "Schweizer Arbeitsmarktdaten für HR, gestützt auf Stelleninserate von den Websites der Firmen."
+    }
+  ]
+}
