@@ -21,7 +21,6 @@ Fragen Sie einfach. Claude wählt den passenden Ablauf selbst.
 | jemanden bei der Laufbahn begleiten | «Ein Automechaniker kann nicht mehr schwer heben. Welche Berufe kommen in Frage?» | `laufbahn-begleitung` |
 | passende Stellen finden | «Welche offenen Stellen im Raum Luzern passen zu einer Sachbearbeiterin mit 60 %?» | `stellensuche` |
 | eine Stelle genau verstehen | «Was steckt hinter diesem Inserat, und wie hebe ich mich ab?» | `stellen-briefing` |
-| nichts Neues verpassen | «Zeig mir jeden Morgen die neuen HR-Stellen im Kanton Aargau.» | `stellen-monitor` |
 | etwas anderes wissen | «In welchen Kantonen wird am häufigsten Homeoffice genannt?» | `arbeitsmarkt-fragen` |
 
 In Claude Code rufen Sie eine Skill auch direkt auf, zum Beispiel mit `/scrambl-skills-intelligence:firmen-briefing SBB`.
@@ -41,8 +40,6 @@ In Claude Code installieren Sie das Plugin mit diesem Befehl:
 ```
 /plugin install scrambl-skills-intelligence --marketplace scramblorg/skills-intelligence-plugin
 ```
-
-Regelmässige Meldungen mit `stellen-monitor` setzen voraus, dass Ihre Claude-App geplante Aufgaben unterstützt.
 
 ## Was Sie über die Daten wissen sollten
 
@@ -69,7 +66,7 @@ Antworten auf häufige Fragen finden Sie auf der [Hilfeseite](https://scrambl.or
 
 ## English
 
-Swiss job market data for HR, right inside Claude. The plugin connects Claude to Scrambl. Skills Intelligence and adds eleven skills that turn job ads from Swiss company websites into something you can use: a market overview for management, a realistic requirements profile, a briefing before a client meeting, or a short list of matching positions. Statistics go back to May 2022.
+Swiss job market data for HR, right inside Claude. The plugin connects Claude to Scrambl. Skills Intelligence and adds ten skills that turn job ads from Swiss company websites into something you can use: a market overview for management, a realistic requirements profile, a briefing before a client meeting, or a short list of matching positions. Statistics go back to May 2022.
 
 The skills are written in German because the plugin is made for the Swiss market. Claude answers in the language you write in.
 
@@ -84,7 +81,6 @@ The skills are written in German because the plugin is made for the Swiss market
 - "A car mechanic can no longer lift heavy loads. Which occupations could work?" (`laufbahn-begleitung`)
 - "Which open positions around Lucerne suit an office clerk at 60%?" (`stellensuche`)
 - "What is really behind this job ad?" (`stellen-briefing`)
-- "Show me new HR positions in the canton of Aargau every morning." (`stellen-monitor`, recurring runs need a Claude app with scheduled tasks)
 - "Which cantons mention working from home most often?" (`arbeitsmarkt-fragen`)
 
 **Setup.** Install the plugin, open its page and connect Scrambl. Skills Intelligence under "Connectors". You create a free account with your email address the first time. It includes 30 queries per day, and a question usually takes three to ten. A membership removes the daily limit.

@@ -1,6 +1,6 @@
 ---
 name: stellensuche
-description: Findet offene Stellen in der Schweiz, die zu einer Person oder einem Profil passen, und ordnet sie nach Chancen, mit Arbeitgeber, Laufzeit, Pensum, Ansatz für die Bewerbung und Link zum Original. Verwenden bei «Suche eine Stelle als …», «Welche Stellen passen zu diesem Profil?», «Wo hat meine Kandidatin die besten Chancen?», «Wen soll ich zuerst kontaktieren?». Für einzelne Stellen im Detail und für die laufende Überwachung gibt es eigene Skills.
+description: Findet offene Stellen in der Schweiz, die zu einer Person oder einem Profil passen, und ordnet sie nach Chancen, mit Arbeitgeber, Laufzeit, Pensum, Ansatz für die Bewerbung und Link zum Original. Verwenden bei «Suche eine Stelle als …», «Welche Stellen passen zu diesem Profil?», «Wo hat meine Kandidatin die besten Chancen?», «Wen soll ich zuerst kontaktieren?». Für eine einzelne Stelle im Detail gibt es die Skill stellen-briefing.
 argument-hint: "[Beruf oder Profil] [Ort] [Pensum]"
 ---
 
