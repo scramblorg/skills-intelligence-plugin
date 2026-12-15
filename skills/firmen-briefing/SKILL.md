@@ -20,8 +20,8 @@ Die Firma. Den Anlass, falls er nicht klar ist: Für ein Verkaufsgespräch zähl
    - **Fremde mit ähnlichem Namen:** Prüfe Website und Ort, bevor du eine Firma mitzählst.
 2. **Wo liegt der Bedarf?** `get_job_counts` nach `occupation_group`, bei wenigen Gruppen nach `occupation`.
 3. **Was wird verlangt?** `get_demand_profile` für die Firma. Über alle Berufe hinweg sind einzelne Skills selten häufig, denn eine Pflegefachperson und ein Koch haben wenig gemeinsam. Aussagekräftiger sind dort die Ausbildungen. Für die ein bis zwei grössten Bereiche lohnt sich ein eigenes Profil.
-4. **Was steht wirklich in den Inseraten?** Eine Seite `search_jobs` mit den Kurzfassungen der Anforderungen. Hier findest du die konkreten Aufgaben, Projekte und Technologien, die das Briefing wertvoll machen.
-5. **Was ist schwierig?** `search_jobs` mit `runtime_days_min`, nach Laufzeit sortiert.
+4. **Was steht wirklich in den Inseraten?** `search_jobs` mit den Kurzfassungen der Anforderungen. Bei einer Firma mit bis zu rund 80 Stellen lies alle Seiten, dann kannst du die Felder genau auszählen. Bei mehr Stellen genügen ein bis zwei Seiten aus den grössten Bereichen. Hier findest du die konkreten Aufgaben, Projekte und Technologien, die das Briefing wertvoll machen.
+5. **Was ist schwierig?** Das Datum der Treffer zeigt, was schon länger offen ist. Tragen viele Stellen dasselbe früheste Datum, wurde die Firma an diesem Tag zum ersten Mal erfasst, und die Laufzeit sagt nichts aus. Lass sie dann weg, ohne es zu erwähnen.
 6. **Nur bei Bedarf der Rückblick** mit den `get_historic_*`-Tools und `company_name`: wenn die Firma im gefragten Bereich gerade wenig ausschreibt oder die Entwicklung gefragt ist.
 
 Das sind meistens sechs bis neun Abfragen.
@@ -42,7 +42,7 @@ Wünscht die Person ein Dokument zum Mitnehmen, setz dasselbe als übersichtlich
 
 ## Darauf achten
 
-- Zähl dieselbe Stelle nur einmal, wenn sie auf Deutsch und Französisch oder unter zwei Adressen ausgeschrieben ist.
+- Zähl dieselbe Stelle nur einmal, wenn sie auf Deutsch und Französisch oder unter zwei Adressen ausgeschrieben ist. Stehen gleicher Titel, gleicher Ort und fast gleicher Text mehrmals da, können es auch mehrere Anstellungen sein: Runde die Zahl und schreib «rund».
 - Prüfe auffällige Treffer. Ein «Product Manager» in der Informatik gehört nicht zum Marketing.
 - Trenne Befund und Deutung. «Sucht acht Fachleute für Operationstechnik» ist ein Befund. «Baut die Chirurgie aus» ist eine Deutung, die als Frage ins Gespräch gehört.
 - Nimm keine Namen von Personen aus Inseraten ins Briefing auf.

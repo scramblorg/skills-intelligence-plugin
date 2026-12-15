@@ -34,7 +34,7 @@ Das sind meistens fünf bis acht Abfragen.
 
 ## Darauf achten
 
-- **Laufzeit:** Das Datum ist der Tag, an dem Scrambl. das Inserat zuerst gesehen hat. Sag «seit mindestens …».
+- **Laufzeit:** Das Datum ist der Tag, an dem Scrambl. das Inserat zuerst gesehen hat. Sag «seit mindestens …». Tragen viele Stellen einer Firma dasselbe früheste Datum, wurde sie an diesem Tag zum ersten Mal erfasst: Zieh daraus keinen Schluss.
 - **Lange offen** kann schwierig zu besetzen heissen, aber auch dauernd ausgeschrieben oder vergessen. Formuliere es als Hinweis.
 - **Dasselbe Inserat mehrmals:** Firmen schreiben oft pro Standort oder Sprache aus. Zähl gleiche Titel derselben Firma nicht als eigene Stellen, wenn Ort und Text gleich sind.
 - **Vorteile** stehen nur im Inserat, wenn die Firma sie erwähnt. Sag «nennen» und nicht «bieten».
