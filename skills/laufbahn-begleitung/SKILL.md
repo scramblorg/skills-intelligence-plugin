@@ -10,7 +10,7 @@ Hinter der Frage steht ein Mensch, für den viel davon abhängt. Die Person, die
 
 ## Zuerst fragen
 
-Ohne diese Angaben führen die Vorschläge oft in die falsche Richtung. Frag in einer einzigen Nachricht nach dem, was noch nicht gesagt wurde, und höchstens nach vier Punkten:
+Ohne diese Angaben führen die Vorschläge oft in die falsche Richtung. Deshalb besteht deine erste Antwort nur aus ein paar Fragen, und du wartest auf die Antwort, bevor du etwas abfragst. Frag in einer einzigen Nachricht nach dem, was noch nicht gesagt wurde, und höchstens nach vier Punkten:
 
 - **Ziel:** im Beruf bleiben, etwas Verwandtes oder etwas ganz Neues?
 - **Wohnort** und wie weit gependelt werden kann
@@ -20,7 +20,7 @@ Ohne diese Angaben führen die Vorschläge oft in die falsche Richtung. Frag in 
 
 Den Grund einer Einschränkung musst du nicht kennen, die Auswirkung auf die Arbeit genügt. Gib in Abfragen nur Beruf, Fähigkeiten und Ort ein, keine Namen und keine Angaben zur Gesundheit.
 
-Will die Person lieber sofort etwas sehen, beginne mit vernünftigen Annahmen und sag, welche es sind.
+Ohne Rückfrage beginnst du nur, wenn Ziel, Wohnort und Einschränkungen schon klar sind oder die Person ausdrücklich sofort etwas sehen will. Dann triff vernünftige Annahmen und sag, welche es sind. Für diese Skill geht das der Regel «Frag nur, wenn …» weiter unten vor.
 
 ## Vorgehen
 
