@@ -27,7 +27,7 @@ In Claude Code rufen Sie eine Skill auch direkt auf, zum Beispiel mit `/scrambl-
 
 ## Einrichten
 
-1. Installieren Sie das Plugin in Claude.
+1. Öffnen Sie in Claude im Browser oder in der Desktop-App «Anpassen» › «Plugins», klicken Sie auf «Hinzufügen» und wählen Sie «Marketplace hinzufügen» und «Aus einem Repository hinzufügen». Geben Sie `scramblorg/skills-intelligence-plugin` ein. Fügen Sie danach unter «Entdecken» das Plugin «Scrambl. Skills Intelligence» hinzu.
 2. Öffnen Sie die Seite des Plugins und verbinden Sie unter «Konnektoren» Scrambl. Skills Intelligence. Beim ersten Mal erstellen Sie dabei mit Ihrer E-Mail-Adresse ein kostenloses Konto.
 3. Stellen Sie Ihre erste Frage. Fragt Claude, ob es auf Scrambl. zugreifen darf, stimmen Sie zu.
 
@@ -83,7 +83,7 @@ The skills are written in German because the plugin is made for the Swiss market
 - "What is really behind this job ad?" (`stellen-briefing`)
 - "Which cantons mention working from home most often?" (`arbeitsmarkt-fragen`)
 
-**Setup.** Install the plugin, open its page and connect Scrambl. Skills Intelligence under "Connectors". You create a free account with your email address the first time. It includes 30 queries per day, and a question usually takes three to ten. A membership removes the daily limit.
+**Setup.** In Claude on the web or in the desktop app, go to "Customize" > "Plugins", select "Add" > "Add marketplace" > "Add from a repository" and enter `scramblorg/skills-intelligence-plugin`. Then add the plugin under "Discover", open its page and connect Scrambl. Skills Intelligence under "Connectors". You create a free account with your email address the first time. It includes 30 queries per day, and a question usually takes three to ten. A membership removes the daily limit.
 
 **Data the plugin sends.** The plugin consists of written instructions and a connection to one server, `https://si.mcp.scrambl.org`, run by Scrambl. AG. It runs no programs on your device and contacts no other service. Scrambl. receives the queries Claude makes for your question (search terms such as occupation, skill, place or company) and your account details when you sign in. Your conversation and the documents you paste are not sent. Feedback is optional and only sent after you have seen the exact text and agreed. See the [privacy policy](https://www.scrambl.org/datenschutz.php).
 
