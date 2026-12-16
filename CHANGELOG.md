@@ -1,6 +1,6 @@
 # Änderungen
 
-## 1.0.7
+## 1.0.8
 
 Ausführlichere Beschreibung für das Verzeichnis von Claude. Die Anleitung geht vom Eintrag im Verzeichnis aus. An den Skills ändert sich nichts.
 
