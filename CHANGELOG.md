@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.0.4
+
+Das Logo liegt neu unter `.claude-plugin/icon.png`, wo das Verzeichnis von Claude es erwartet. An den Skills ändert sich nichts.
+
 ## 1.0.3
 
 - Alle Skills stellen höchstens zwei Abfragen gleichzeitig und antworten mit dem, was schon da ist, wenn Scrambl. zu viele Abfragen meldet. Zu viele Abfragen in kurzer Zeit konnten das Konto sperren.
