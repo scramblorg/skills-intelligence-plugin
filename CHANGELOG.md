@@ -2,7 +2,7 @@
 
 ## 1.0.4
 
-Das Logo liegt neu unter `.claude-plugin/icon.png`, wo das Verzeichnis von Claude es erwartet. An den Skills ändert sich nichts.
+Das Logo liegt neu dort, wo das Verzeichnis von Claude es erwartet. An den Skills ändert sich nichts.
 
 ## 1.0.3
 
