@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.0.5
+
+Ausführlichere Beschreibung für das Verzeichnis von Claude, und die Anleitung im README geht vom Eintrag im Verzeichnis aus. An den Skills ändert sich nichts.
+
 ## 1.0.4
 
 Das Logo liegt neu dort, wo das Verzeichnis von Claude es erwartet. An den Skills ändert sich nichts.
