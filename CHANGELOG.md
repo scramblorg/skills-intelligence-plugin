@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.0.9
+
+Die Beschreibung für das Verzeichnis von Claude ist ein Fliesstext, weil das Verzeichnis Zeilenumbrüche entfernt. An den Skills ändert sich nichts.
+
 ## 1.0.8
 
 Ausführlichere Beschreibung für das Verzeichnis von Claude. Die Anleitung geht vom Eintrag im Verzeichnis aus. An den Skills ändert sich nichts.
