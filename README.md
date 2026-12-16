@@ -23,11 +23,11 @@ Fragen Sie einfach. Claude wählt den passenden Ablauf selbst.
 | eine Stelle genau verstehen | «Was steckt hinter diesem Inserat, und wie hebe ich mich ab?» | `stellen-briefing` |
 | etwas anderes wissen | «In welchen Kantonen wird am häufigsten Homeoffice genannt?» | `arbeitsmarkt-fragen` |
 
-In Claude Code rufen Sie eine Skill auch direkt auf, zum Beispiel mit `/scrambl-skills-intelligence:firmen-briefing SBB`.
+In Claude Code rufen Sie eine Skill auch direkt über ihren Namen auf.
 
 ## Einrichten
 
-1. Öffnen Sie in Claude im Browser oder in der Desktop-App «Anpassen» › «Plugins», klicken Sie auf «Hinzufügen» und wählen Sie «Marketplace hinzufügen» und «Aus einem Repository hinzufügen». Geben Sie `scramblorg/skills-intelligence-plugin` ein. Fügen Sie danach unter «Entdecken» das Plugin «Scrambl. Skills Intelligence» hinzu.
+1. Öffnen Sie im Browser [Scrambl. Skills Intelligence im Verzeichnis von Claude](https://claude.ai/directory/plugins/plugin_0125iK47rBqrt889Z6ziR7YB) und klicken Sie auf «Hinzufügen».
 2. Öffnen Sie die Seite des Plugins und verbinden Sie unter «Konnektoren» Scrambl. Skills Intelligence. Beim ersten Mal erstellen Sie dabei mit Ihrer E-Mail-Adresse ein kostenloses Konto.
 3. Stellen Sie Ihre erste Frage. Fragt Claude, ob es auf Scrambl. zugreifen darf, stimmen Sie zu.
 
@@ -35,11 +35,7 @@ Haben Sie den Konnektor «Scrambl. Skills Intelligence» schon verbunden, verwen
 
 Das kostenlose Konto enthält 30 Abfragen pro Tag. Eine Frage braucht meistens drei bis zehn davon. Eine Mitgliedschaft hebt das Tageslimit auf. Alle Angaben dazu finden Sie auf [scrambl.org/skills-intelligence](https://scrambl.org/skills-intelligence/).
 
-In Claude Code installieren Sie das Plugin mit diesem Befehl:
-
-```
-/plugin install scrambl-skills-intelligence --marketplace scramblorg/skills-intelligence-plugin
-```
+Das Plugin funktioniert auch in Cowork und in Claude Code.
 
 ## Was Sie über die Daten wissen sollten
 
@@ -50,7 +46,7 @@ In Claude Code installieren Sie das Plugin mit diesem Befehl:
 
 ## Welche Daten das Plugin überträgt
 
-Das Plugin besteht aus Anleitungen in Textform (den Skills) und der Verbindung zu einem einzigen Server: `https://si.mcp.scrambl.org`, betrieben von der Scrambl. AG. Es führt keine Programme auf Ihrem Gerät aus und sendet nichts an andere Dienste.
+Das Plugin besteht aus Anleitungen in Textform (den Skills) und der Verbindung zu einem einzigen Server: [si.mcp.scrambl.org](https://si.mcp.scrambl.org), betrieben von der Scrambl. AG. Es führt keine Programme auf Ihrem Gerät aus und sendet nichts an andere Dienste.
 
 - **An Scrambl. gehen** die Abfragen, die Claude für Ihre Frage stellt, also Suchbegriffe wie Beruf, Skill, Ort oder Firma, und die Angaben Ihres Kontos bei der Anmeldung.
 - **Nicht übertragen werden** Ihr Gespräch mit Claude und Dokumente, die Sie einfügen. Die Skills weisen Claude an, keine Namen und keine Angaben zur Gesundheit in Abfragen zu schreiben.
@@ -83,9 +79,9 @@ The skills are written in German because the plugin is made for the Swiss market
 - "What is really behind this job ad?" (`stellen-briefing`)
 - "Which cantons mention working from home most often?" (`arbeitsmarkt-fragen`)
 
-**Setup.** In Claude on the web or in the desktop app, go to "Customize" > "Plugins", select "Add" > "Add marketplace" > "Add from a repository" and enter `scramblorg/skills-intelligence-plugin`. Then add the plugin under "Discover", open its page and connect Scrambl. Skills Intelligence under "Connectors". You create a free account with your email address the first time. It includes 30 queries per day, and a question usually takes three to ten. A membership removes the daily limit.
+**Setup.** Open [Scrambl. Skills Intelligence in Claude's directory](https://claude.ai/directory/plugins/plugin_0125iK47rBqrt889Z6ziR7YB) in your browser and add the plugin. Then open its page and connect Scrambl. Skills Intelligence under "Connectors". You create a free account with your email address the first time. It includes 30 queries per day, and a question usually takes three to ten. A membership removes the daily limit.
 
-**Data the plugin sends.** The plugin consists of written instructions and a connection to one server, `https://si.mcp.scrambl.org`, run by Scrambl. AG. It runs no programs on your device and contacts no other service. Scrambl. receives the queries Claude makes for your question (search terms such as occupation, skill, place or company) and your account details when you sign in. Your conversation and the documents you paste are not sent. Feedback is optional and only sent after you have seen the exact text and agreed. See the [privacy policy](https://www.scrambl.org/datenschutz.php).
+**Data the plugin sends.** The plugin consists of written instructions and a connection to one server, [si.mcp.scrambl.org](https://si.mcp.scrambl.org), run by Scrambl. AG. It runs no programs on your device and contacts no other service. Scrambl. receives the queries Claude makes for your question (search terms such as occupation, skill, place or company) and your account details when you sign in. Your conversation and the documents you paste are not sent. Feedback is optional and only sent after you have seen the exact text and agreed. See the [privacy policy](https://www.scrambl.org/datenschutz.php).
 
 **Support.** [support@scrambl.org](mailto:support@scrambl.org)
 
