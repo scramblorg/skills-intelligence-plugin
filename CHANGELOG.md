@@ -1,5 +1,9 @@
 # Änderungen
 
+## 1.0.10
+
+`nachfrage-entwicklung` und `arbeitsmarkt-ueberblick`: kürzere Anleitung für die Entwicklung seit 2022, ohne Erklärungen zur Datenbasis.
+
 ## 1.0.9
 
 Die Beschreibung für das Verzeichnis von Claude ist ein Fliesstext, weil das Verzeichnis Zeilenumbrüche entfernt. An den Skills ändert sich nichts.

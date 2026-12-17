@@ -18,7 +18,7 @@ Der Beruf genügt. Ohne Angabe zur Region gilt die ganze Schweiz, sag das in der
 2. **Verteilung** mit `get_job_counts` nach `canton`, oder nach `industry`, wenn die Region schon feststeht.
 3. **Firmen** mit `get_job_counts` nach `company`.
 4. **Anforderungen** mit `get_demand_profile`.
-5. **Entwicklung** mit `get_historic_trend`, zusammengefasst nach Jahr. Eine lange Reihe wählen, die 2022 bis 2026 abdeckt, und den Anteil am ganzen Markt nehmen. Ergibt sich null oder ein plötzlicher Sprung, lief der Beruf früher unter einem anderen Namen: in der Berufsgruppe nach Berufen aufteilen und den passenden nehmen.
+5. **Entwicklung** mit `get_historic_trend`, zusammengefasst nach Jahr. Eine lange Reihe wählen, die 2022 bis 2026 abdeckt, und den Anteil am ganzen Markt nehmen. Ergibt sich null oder ein plötzlicher Sprung, in der Berufsgruppe nach Berufen aufteilen und den passenden nehmen.
 
 Das sind meistens fünf bis sieben Abfragen.
 

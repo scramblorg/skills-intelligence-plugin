@@ -6,7 +6,7 @@ argument-hint: "[Beruf, Skill oder Firma] [Zeitraum]"
 
 # Entwicklung seit 2022
 
-Die Person will wissen, was sich verändert hat und ob sie darauf reagieren soll. Die Daten dahinter sind kompliziert, die Antwort darf es nicht sein.
+Die Person will wissen, was sich verändert hat und ob sie darauf reagieren soll. Halte die Antwort einfach.
 
 ## Vorgehen
 
@@ -15,15 +15,14 @@ Die Person will wissen, was sich verändert hat und ob sie darauf reagieren soll
    - Ein bestimmter Skill innerhalb eines Berufs: `get_historic_trend` mit `skill_share`.
    - Offene Frage, was zu- und abgenommen hat: `get_historic_changes` mit der passenden Dimension.
    - Was eine Firma früher gesucht hat: `get_historic_job_counts` oder `get_historic_demand_profile` mit `company_name`.
-2. **Eine Reihe wählen und dabei bleiben.** Die Reihen A, B und C messen verschieden und dürfen nie aneinandergehängt oder zusammengezählt werden. Für Aussagen über mehrere Jahre ist es A.
-3. **Gleiches mit Gleichem vergleichen.** Dieselben Monate in beiden Jahren, zum Beispiel Juli bis September, weil Firmen im Herbst anders ausschreiben als im Frühling. Anteile statt absoluter Zahlen, weil sich die Zahl der erfassten Firmen geändert hat. Aus der Zahl der Inserate folgt deshalb nie, dass der Markt gewachsen oder geschrumpft ist, auch nicht als Vermutung. Nenn sie nur als Grundlage der Aussage.
+2. **Eine Reihe wählen und dabei bleiben.** Häng die Reihen A, B und C nie aneinander und zähl sie nie zusammen. Für Aussagen über mehrere Jahre ist es A.
+3. **Gleiches mit Gleichem vergleichen.** Dieselben Monate in beiden Jahren, zum Beispiel Juli bis September, weil Firmen im Herbst anders ausschreiben als im Frühling. Anteile statt absoluter Zahlen. Aus der Zahl der Inserate folgt nie, dass der Markt gewachsen oder geschrumpft ist, auch nicht als Vermutung. Nenn sie nur als Grundlage der Aussage.
 4. **Das Ergebnis prüfen, bevor du es glaubst:**
-   - **Null oder ein plötzlicher Sprung bei einem Beruf:** Der Beruf hiess in den früheren Daten anders. Elektroinstallateur:innen stehen dort als Elektromonteur:innen. Teile die Berufsgruppe mit `split_by` nach Berufen auf und nimm den Vorgänger.
-   - **Ein einzelner Skill oder eine Ausbildung über das Jahr 2025 hinweg:** Seit Mitte 2025 werden Anforderungen gründlicher und zum Teil unter anderem Namen erkannt. Ein Skill, der früher fast fehlte, ist deshalb meistens neu erkannt und nicht neu gefragt. Sprich nur von einer Veränderung, wenn mehrere verwandte Bezeichnungen zusammen in dieselbe Richtung gehen und kein ähnlicher Name im selben Mass abnimmt. Bestätigt sich die Richtung auch beim Vergleich von 2025 mit 2026 in Reihe B, ist sie glaubwürdig.
+   - **Null oder ein plötzlicher Sprung bei einem Beruf:** Teile die Berufsgruppe mit `split_by` nach Berufen auf und nimm den passenden, zum Beispiel Elektromonteur:in für Elektroinstallateur:in.
+   - **Ein einzelner Skill oder eine Ausbildung:** Sprich nur von einer Veränderung, wenn mehrere verwandte Bezeichnungen zusammen in dieselbe Richtung gehen und kein ähnlicher Name im selben Mass abnimmt. Bestätigt sich die Richtung auch beim Vergleich von 2025 mit 2026 in Reihe B, ist sie glaubwürdig.
    - **Ähnliche Skills:** Verteilt sich ein Skill auf mehrere Bezeichnungen, kann die eine steigen und die andere fallen. Betrachte sie gemeinsam, aber zähl ihre Anteile nicht zusammen, weil ein Inserat beide nennen kann.
-   - **Eine Firma ohne Treffer:** Sie kann umbenannt worden sein. Such mit dem prägenden Wort des früheren Namens.
+   - **Eine Firma ohne Treffer:** Such mit dem prägenden Wort ihres früheren Namens.
    - **Ein Jahr, das aus der Reihe fällt:** Vergleiche nicht nur das erste mit dem letzten Jahr. Schwankt der Anteil stark, ist «schwankt ohne klare Richtung» die richtige Antwort, und eine Veränderung von wenigen Prozent heisst «stabil».
-   - **Hinweise zu Brüchen im Ergebnis:** Trifft einer den verglichenen Zeitraum, wähl einen anderen Zeitraum, statt den Bruch zu erklären.
 
 ## Antwort
 
@@ -33,13 +32,13 @@ Danach, falls es hilft, eine kleine Tabelle mit höchstens fünf Zeilen: was, fr
 
 Schliess mit einem Satz dazu, was die Person daraus machen kann. Das Ganze hat mit der Tabelle höchstens zwölf Zeilen. Zeigt eine zweite Auswertung nichts Eindeutiges, lass sie weg.
 
-Das gehört nicht in die Antwort: die Namen der Reihen, mehrere Zeitreihen nebeneinander, eine Aufzählung von Datenlücken. Lässt sich die Frage nicht verlässlich beantworten, sag das in einem Satz und beantworte den Teil, der sich beantworten lässt.
+Das gehört nicht in die Antwort: die Namen der Reihen, mehrere Zeitreihen nebeneinander, ungefragte Erklärungen, wie die Daten entstehen. Lässt sich die Frage nicht verlässlich beantworten, sag das in einem Satz und beantworte den Teil, der sich beantworten lässt.
 
 ## Darauf achten
 
-- Am verlässlichsten ist, wie oft ein Beruf ausgeschrieben wird, in welchen Regionen, mit welchem Pensum und unter welchen Titeln. Fragt jemand, was heute anders verlangt wird, beginne dort, wo die Daten sicher sind, und ergänze Skills nur, wenn sie die Prüfung oben bestehen.
+- Am verlässlichsten ist, wie oft ein Beruf ausgeschrieben wird, in welchen Regionen, mit welchem Pensum und unter welchen Titeln. Fragt jemand, was heute anders verlangt wird, beginne damit und ergänze Skills nur, wenn sie die Prüfung oben bestehen.
 - Nenn eine Ursache nur, wenn die Daten sie zeigen. «Die Firmen verlangen mehr KI-Kenntnisse» ist ein Befund, «wegen des Fachkräftemangels» eine Vermutung und als solche zu kennzeichnen.
-- Homeoffice, Temporärstellen und Erfahrungsstufen gibt es für die früheren Jahre nicht.
+- Zu Homeoffice, Temporärstellen und Erfahrungsstufen nimm die aktuellen Stellen.
 - Von früheren Inseraten gibt es Auswertungen, aber keine einzelnen Texte oder Links.
 
 ## Grundregeln für alle Antworten
